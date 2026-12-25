@@ -1,19 +1,26 @@
 :root {
-  --text: #1f1c18;
-  --muted: #6b655c;
-  --line: #e2dccf;
-  --bg: #f6f2ea;
+  --text: #f2f2f0;
+  --muted: #9a9a94;
+  --line: #2a2a27;
+  --bg: #0a0a0a;
   --max-width: 860px;
+  --font-sans: "IBM Plex Sans", system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 }
 
 * { box-sizing: border-box; }
 
 body {
   margin: 0;
-  font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial;
+  font-family: var(--font-sans);
   color: var(--text);
   background: var(--bg);
   line-height: 1.6;
+}
+
+h1, h2, h3 {
+  font-family: var(--font-sans);
+  font-weight: 500;
 }
 
 .container {
@@ -34,6 +41,8 @@ body {
   gap: 8px 18px;
   justify-content: center;
   margin-top: 18px;
+  font-family: var(--font-mono);
+  font-size: 14px;
 }
 
 .section {
@@ -66,6 +75,8 @@ body {
   flex-wrap: wrap;
   gap: 14px;
   margin-top: 10px;
+  font-family: var(--font-mono);
+  font-size: 14px;
 }
 
 a {
@@ -88,12 +99,14 @@ a:hover { border-bottom-color: var(--text); }
 /* Entry counter shown next to nav links */
 .nav-count {
   color: var(--muted);
-  font-size: 0.85em;
+  font-size: 0.9em;
 }
 
 .footer {
   margin-top: 32px;
   color: var(--muted);
+  font-family: var(--font-mono);
+  font-size: 13px;
 }
 
 /* =========================
