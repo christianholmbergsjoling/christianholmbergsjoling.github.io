@@ -35,11 +35,14 @@ h1, h2, h3 {
   padding-bottom: 24px;
 }
 
+.hero h1 { margin: 0; }
+
 .subtitle {
-  margin: 6px 0 0;
-  font-size: 15px;
-  font-weight: 400;
-  color: var(--muted);
+  margin: 2px 0 0;
+  font-family: var(--font-sans);
+  font-size: 13px;
+  font-weight: 500;
+  color: #6b6b64;
 }
 
 .nav {
@@ -130,8 +133,6 @@ a:hover { border-bottom-color: var(--text); }
     gap: 24px;
     text-align: left;
   }
-
-  .hero h1 { margin: 0; }
 
   .nav { justify-content: flex-start; }
 
