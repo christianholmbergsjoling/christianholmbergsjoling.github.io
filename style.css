@@ -35,6 +35,13 @@ h1, h2, h3 {
   padding-bottom: 24px;
 }
 
+.subtitle {
+  margin: 6px 0 0;
+  font-size: 15px;
+  font-weight: 400;
+  color: var(--muted);
+}
+
 .nav {
   display: flex;
   flex-wrap: wrap;
